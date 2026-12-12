@@ -1,6 +1,6 @@
 # AGENTS.md (Template)
 
-> **Last updated:** 2026-02-23
+> **Last updated:** 2026-12-12
 
 Define role-specialized sub-agents for compliance workflows.
 

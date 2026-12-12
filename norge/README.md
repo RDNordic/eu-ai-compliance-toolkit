@@ -1,6 +1,6 @@
 # KI-forordningen i Norge: status og hva som gjelder nå
 
-> **Sist oppdatert:** 2026-11-24
+> **Sist oppdatert:** 2026-12-12
 >
 > For offentlige virksomheter som bruker KI: kommuner, fylkeskommuner og statlige etater.
 >
@@ -13,13 +13,13 @@
 - **Regjeringen sikter mot å legge fram KI-loven for Stortinget våren 2027.** Det er et mål, ikke en fastsatt dato.
 - **Bruk tiden til å forberede dere.** Start med oversikt over hvilke KI-verktøy dere bruker. Se [Små steg dere kan ta nå](#små-steg-dere-kan-ta-nå).
 
-## Status per 24. november 2026
+## Status per 12. desember 2026
 
 | Spørsmål | Status | Kilde |
 |----------|--------|-------|
 | Er KI-forordningen tatt inn i EØS-avtalen? | **Nei.** EFTA oppgir at forordningen er under vurdering for innlemmelse av Island, Liechtenstein og Norge. Ingen beslutning i EØS-komiteen. | NO-01 |
-| Når kommer den norske KI-loven? | Utkastet var på høring sommeren 2025 og fikk omtrent 150 høringssvar. I august 2026 varslet regjeringen ny høring høsten 2026 og et mål om å legge fram loven for Stortinget våren 2027. Pressemeldingen 30. oktober 2026 sier bare at departementet «for tiden» arbeider med lovproposisjonen, uten ny dato. Vi har ikke funnet at ny høring av selve loven er sendt ut. | NO-02, NO-03 |
-| Er det en høring åpen nå? | **Ja**, om EUs endringer i KI-forordningen (den såkalte KI-omnibusen, forordning (EU) 2026/1744). Sendt 30. oktober 2026, **frist 11. desember 2026**. KS, Datatilsynet, Nkom, fylkeskommunene og statsforvalterne står på høringslisten. | NO-03 |
+| Når kommer den norske KI-loven? | Utkastet var på høring sommeren 2025 og fikk omtrent 150 høringssvar. I august 2026 varslet regjeringen ny høring høsten 2026 og et mål om å legge fram loven for Stortinget våren 2027. Pressemeldingen 30. oktober 2026 sier bare at departementet «for tiden» arbeider med lovproposisjonen, uten ny dato. Per 12. desember 2026 har vi ikke funnet at ny høring av selve loven er sendt ut, eller at en lovproposisjon er lagt fram. | NO-02, NO-03 |
+| Høringen om EUs endringer (KI-omnibusen) | Høringen om forordning (EU) 2026/1744 ble sendt 30. oktober 2026 og hadde **frist 11. desember 2026**. Fristen er ute, og saken står nå som «Under behandling». Høringssvarene skal publiseres på høringssiden. | NO-03 |
 | Hvem skal føre tilsyn? | Nkom er utpekt som koordinerende tilsynsmyndighet. Sektormyndigheter skal føre tilsyn på egne områder. | NO-04 |
 | Ny forvaltningslov? | Vedtatt (LOV-2025-06-20-81), men **ikke i kraft**. Kongen bestemmer tidspunktet. Til da gjelder forvaltningsloven fra 1967. | NO-05 |
 
@@ -73,7 +73,7 @@ Bruker dere en KI-assistent (for eksempel Claude, ChatGPT eller Copilot)? Lim in
 Denne mappen er under oppbygging. Planlagt innhold:
 
 - [x] Status og hva som gjelder nå (denne siden)
-- [ ] Kombinert DPIA og FRIA for offentlige virksomheter
+- [x] [Kombinert DPIA og FRIA for offentlige virksomheter](kombinert-dpia-fria.md) (utkast)
 - [ ] Spørreskjema: KI-støtte i saksbehandling
 - [ ] Spørreskjema: KI-assistent for ansatte
 - [ ] Eksempel: kommunal saksbehandling (oversatt fra [dette eksemplet](../claude-code-intake/triage-summary.md))
@@ -88,7 +88,7 @@ Malene i denne mappen blir frigitt under CC0, som malene i [`starter-pack/`](../
 |------|----------------------|-------------|--------|
 | EØS-innlemmelse | Beslutning i EØS-komiteen om KI-forordningen og omnibusen | 2027-01-15 | Under vurdering |
 | KI-loven | Ny høring, lovproposisjon til Stortinget | 2027-01-15 | Lovproposisjon under arbeid |
-| Omnibus-høringen | Høringssvar og departementets oppfølging etter fristen 11.12.2026 | 2026-12-15 | Åpen høring |
+| Omnibus-høringen | Publiserte høringssvar og departementets oppfølging | 2027-01-15 | Frist utløpt 11.12.2026, under behandling |
 | Ny forvaltningslov | Ikrafttredelse og forskrift om automatisert saksbehandling | 2027-01-15 | Ikke i kraft |
 | Nkom og sektormyndigheter | Veiledning, kontaktpunkt, tilsynsansvar | 2027-01-15 | Ikke sjekket i detalj |
 
@@ -98,9 +98,9 @@ Malene i denne mappen blir frigitt under CC0, som malene i [`starter-pack/`](../
 |----|---------|-------|-------|---------|
 | NO-01 | KI-forordningen er under vurdering for innlemmelse i EØS-avtalen; ingen beslutning i EØS-komiteen | EFTA, EEA-Lex | https://www.efta.int/eea-lex/32024R1689 | 2026-11-24 |
 | NO-02 | Ny høring varslet høsten 2026; mål om lovproposisjon våren 2027 | Regjeringen, pressemelding 4.8.2026 | https://www.regjeringen.no/no/aktuelt/tung-vil-sende-ki-loven-med-endringer-pa-horing/id3169693/ | 2026-11-02 |
-| NO-03 | Høring om KI-omnibusen sendt 30.10.2026, frist 11.12.2026; departementet arbeider med lovproposisjonen | Regjeringen, høringsside og pressemelding 30.10.2026 | https://www.regjeringen.no/no/dokumenter/horing-eus-ki-omnibus/id3181463/ og https://www.regjeringen.no/no/aktuelt/regjeringen-sender-forenklinger-i-ki-forordningen-pa-horing/id3187283/ | 2026-11-24 |
+| NO-03 | Høring om KI-omnibusen sendt 30.10.2026, frist 11.12.2026, nå «Under behandling»; departementet arbeider med lovproposisjonen | Regjeringen, høringsside og pressemelding 30.10.2026 | https://www.regjeringen.no/no/dokumenter/horing-eus-ki-omnibus/id3181463/ og https://www.regjeringen.no/no/aktuelt/regjeringen-sender-forenklinger-i-ki-forordningen-pa-horing/id3187283/ | 2026-12-12 |
 | NO-04 | Nkom er koordinerende tilsynsmyndighet for KI | Nkom | https://nkom.no/aktuelt/nkom-blir-vaktbikkje-for-kunstig-intelligens-i-norge | 2026-11-02 |
-| NO-05 | Ny forvaltningslov er ikke i kraft; Kongen bestemmer; §§ 11 og 12 om automatiserte avgjørelser | Lovdata, LOV-2025-06-20-81 | https://lovdata.no/lov/2025-06-20-81 | 2026-11-24 |
+| NO-05 | Ny forvaltningslov er ikke i kraft; Kongen bestemmer; §§ 11 og 12 om automatiserte avgjørelser | Lovdata, LOV-2025-06-20-81 | https://lovdata.no/lov/2025-06-20-81 | 2026-12-12 |
 | NO-06 | KI-forordningen kan gjelde der resultatet fra et KI-system brukes i EU | Forordning (EU) 2024/1689 art. 2(1)(c) | https://eur-lex.europa.eu/eli/reg/2024/1689/oj | 2026-07-31 |
 | NO-07 | FRIA kan vise til eller bygge på DPIA-en | Forordning (EU) 2026/1744 art. 1(13), som endrer art. 27(4) og (5) | https://eur-lex.europa.eu/eli/reg/2026/1744/oj | 2026-11-02 |
 | NO-08 | Eldre høyrisikosystemer brukt av offentlige myndigheter: frist 2. august 2030 | Forordning (EU) 2024/1689 art. 111(2), som endret ved 2026/1744 | https://eur-lex.europa.eu/eli/reg/2026/1744/oj | 2026-11-02 |

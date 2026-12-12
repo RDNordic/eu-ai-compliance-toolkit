@@ -1,6 +1,6 @@
 # Claim-to-Source Register Template
 
-> **Last updated:** 2026-07-31
+> **Last updated:** 2026-12-12
 
 Use this template to map legal and compliance claims to primary sources and verification dates.
 

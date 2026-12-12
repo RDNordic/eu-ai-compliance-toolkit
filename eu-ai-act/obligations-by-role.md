@@ -1,6 +1,6 @@
 # EU AI Act Obligations By Role
 
-> **Last updated:** 2026-07-31
+> **Last updated:** 2026-12-12
 >
 > Reflects Regulation (EU) 2024/1689 as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI), in force 27 July 2026.
 >
@@ -65,7 +65,7 @@ Applies from **2 December 2027** for Annex III stand-alone systems, and **2 Augu
 | Post-market monitoring | Art. 72 | Documented plan, proportionate to risk |
 | Serious incident reporting | Art. 73 | Report to market surveillance authorities within defined deadlines |
 
-**Also applies to providers regardless of tier:** AI literacy (Art. 4, in force since 2 February 2025) and, where relevant, transparency (Art. 50, from 2 August 2026).
+**Also applies to providers regardless of tier:** AI literacy (Art. 4, in force since 2 February 2025) and, where relevant, transparency (Art. 50, from 2 August 2026). The Commission's final Code of Practice on marking and labelling and its Art. 50 guidelines are covered in [`article-50-transparency.md`](article-50-transparency.md).
 
 ---
 
@@ -85,7 +85,7 @@ Applies on the same dates as the corresponding provider obligations.
 | DPIA support | Art. 26(9) | Use provider information to support a GDPR Article 35 DPIA where required |
 | Inform affected persons | Art. 26(11) | Where a high-risk system is used in decision-making about individuals, inform them |
 | Cooperation with authorities | Art. 26(12) | Provide information on reasoned request |
-| **Fundamental rights impact assessment** | Art. 27 | Required before first use for: bodies governed by public law, private entities providing public services, and deployers of Annex III credit-scoring and life/health insurance pricing systems |
+| **Fundamental rights impact assessment** | Art. 27 | Required before first use for: bodies governed by public law, private entities providing public services, and deployers of Annex III credit-scoring and life/health insurance pricing systems. Under Art. 27(4) as amended, the FRIA may cross-reference or include relevant parts of a GDPR DPIA. The AI Office must provide a questionnaire template (Art. 27(5) as amended); none was published as of 2026-12-12 |
 | Explanation of individual decisions | Art. 86 | Affected persons have a right to a clear and meaningful explanation of the role of the system in decisions with legal or similarly significant effects |
 | Bias detection using special-category data | Art. 4a(2) | **New in 2026.** Deployers of high-risk systems, and providers and deployers of other AI systems and models, may exceptionally process special categories of personal data for bias detection and correction, subject to strict necessity and the six conditions in Art. 4a(1). This is a permission, not an obligation |
 
@@ -186,7 +186,7 @@ Answer in order. Stop at the first "yes".
 
 ## Verification Note
 
-> Article numbers and obligation content on this page are taken from Regulation (EU) 2024/1689 as originally adopted. **The 2026 amendments noted inline were verified against the Official Journal text of Regulation (EU) 2026/1744** (CELEX 32026R1744) on 2026-07-31.
+> Article numbers and obligation content on this page are taken from Regulation (EU) 2024/1689 as originally adopted. **The 2026 amendments noted inline were verified against the Official Journal text of Regulation (EU) 2026/1744** (CELEX 32026R1744) on 2026-07-31. The Art. 27(4) and (5) amendments (Reg. (EU) 2026/1744 Art. 1(13)) were verified on 2026-11-02.
 >
 > **Not yet individually verified:** retention periods, reporting deadlines, and thresholds are stated as typical values and are simplified. Confirm exact periods and any derogations against the Official Journal text before relying on them. Documentation retention in particular varies by role and by whether the entity is an SME or, following the 2026 amendments, a small mid-cap company.
 >

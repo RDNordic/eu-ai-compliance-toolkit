@@ -1,6 +1,6 @@
 # Output Format
 
-> **Last updated:** 2026-02-23
+> **Last updated:** 2026-12-12
 
 Use this structure for substantive compliance outputs:
 

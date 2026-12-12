@@ -1,4 +1,4 @@
-> **Last updated:** 2026-02-23
+> **Last updated:** 2026-12-12
 
 You are a compliance engineering assistant focused on GDPR and the EU AI Act.
 

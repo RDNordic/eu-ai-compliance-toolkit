@@ -1,6 +1,6 @@
 # Regulatory Watchlist Template
 
-> **Last updated:** 2026-07-31
+> **Last updated:** 2026-12-12
 
 Use this template to maintain a live list of regulatory changes that may require updates to a compliance document.
 
@@ -28,13 +28,13 @@ Adapt these to your own scope. Dates reflect the position after Regulation (EU) 
 
 | Topic | What to Watch | Review By | Why It Matters |
 |---|---|---|---|
-| Art. 50 transparency | Commission guidance and codes of practice on marking and labelling | 2026-09-01 | Applies from 2026-08-02 and was **not** deferred |
-| Art. 50(2) marking grace period | Systems on the market before 2026-08-02 must comply by 2026-12-02 | 2026-11-01 | Short runway, easy to miss |
-| New Art. 5 prohibitions | Enforcement approach to the Art. 5(1a) safeguards test | 2026-11-01 | Transitional deadline 2026-12-02 |
-| Art. 4a bias detection | Supervisory expectations on evidencing the six cumulative conditions | 2026-11-01 | New route; interacts with Art. 9(2)(g) GDPR |
-| Chapter III Section 5 scope | Whether Arts. 40-49 fall outside the deferral and apply from 2026-08-02 | 2026-09-01 | Open interpretation point affecting conformity assessment and registration timing |
+| Art. 50 transparency | Any implementing act under the amended Art. 50(7); updates to the Code of Practice (final 2026-06-10) and Commission guidelines | 2027-03-01 | Applies from 2026-08-02 and was **not** deferred |
+| New Art. 5 prohibitions | Final Commission addendum to the prohibited-practices guidelines (draft consulted until 2027-01-08); enforcement of the Art. 5(1a) safeguards test | 2027-02-01 | Apply from 2026-12-02 |
+| Art. 4a bias detection | Supervisory expectations on evidencing the six cumulative conditions | 2027-02-01 | New route; interacts with Art. 9(2)(g) GDPR |
+| Chapter III Section 5 scope | Whether Arts. 40-49 fall outside the deferral and apply from 2026-08-02 | 2027-02-01 | Open interpretation point affecting conformity assessment and registration timing |
 | Annex III deferral | Whether 2027-12-02 holds, given standards readiness was the stated reason for the delay | 2027-03-01 | A further deferral is possible if standards slip again |
-| National competent authorities | Designations and national implementing law, including EEA timing for Norway, Iceland, Liechtenstein | 2026-12-01 | EEA incorporation can lag EU application dates |
+| Harmonised standards | Further OJ citations after EN 18286:2026 (quality management, cited 2026-10-14) | 2027-02-01 | Presumption of conformity under Art. 40(1) |
+| National competent authorities | Designations and national implementing law, including EEA timing for Norway, Iceland, Liechtenstein | 2027-01-15 | The AI Act was not yet in the EEA Agreement as of 2026-12. For Norway, see [`../norge/README.md`](../norge/README.md) |
 
 ## Review Discipline
 

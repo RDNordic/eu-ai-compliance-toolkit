@@ -1,6 +1,6 @@
 # CLAUDE.md (Template)
 
-> **Last updated:** 2026-02-23
+> **Last updated:** 2026-12-12
 
 Purpose: Configure a Claude-style assistant to support GDPR and EU AI Act work using this toolkit.
 
@@ -16,6 +16,8 @@ Purpose: Configure a Claude-style assistant to support GDPR and EU AI Act work u
 3. Flag uncertainty explicitly.
 4. Do not present legal conclusions as definitive legal advice.
 5. If source support is missing, say "insufficient source support".
+6. Apply the AI Act as amended by Regulation (EU) 2026/1744. Take application dates from `eu-ai-act/application-dates.md`, not from memory: many secondary sources still give pre-2026 dates.
+7. For EEA countries (Norway, Iceland, Liechtenstein), do not assume the AI Act applies nationally. Check its EEA status first (for Norway, `norge/README.md`).
 
 ## Required Output
 Use `agents/OUTPUT-FORMAT.md` for every substantive response.

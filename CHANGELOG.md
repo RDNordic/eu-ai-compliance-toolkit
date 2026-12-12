@@ -8,6 +8,19 @@ All notable changes to this project will be documented in this file.
 - **`norge/README.md`** (in Norwegian Bokmål): status of the AI Act in Norway as of 2026-11-24, written for public bodies that use AI. Covers EEA status, the KI-loven timeline, the open omnibus consultation (deadline 2026-12-11), supervision, and the new Public Administration Act (adopted but not in force; §§ 11 and 12 on automated decisions). Separates what applies now (GDPR) from what is coming, lists small first steps, and includes a watchlist and an eight-row source register (NO-01 to NO-08).
 - The README path table and EEA note link to the new page.
 - CI: the header and staleness checks accept `Sist oppdatert` for Norwegian documents, and `norge/` is in the 120-day legal tier.
+- **`norge/kombinert-dpia-fria.md`** (draft, CC0): one template covering a GDPR DPIA (Art. 35) and an AI Act FRIA (Art. 27). Each section shows which requirement it covers. FRIA parts are marked optional until the AI Act applies in Norway. Seven-row source register (DF-01 to DF-07); Art. 27 and Arts. 35–36 checked against the official texts on 2026-12-12.
+
+### Changed (2026-12-12 status refresh)
+- `norge/README.md`: status as of 2026-12-12. The omnibus consultation closed on 11 Dec and is "Under behandling"; no new KI-loven consultation or bill found; the new Public Administration Act is still not in force.
+- `risk-classification.md`: the Art. 5 watchlist row reviewed. The new prohibitions apply from 2026-12-02, and the Commission's consultation on a draft guidelines addendum runs until 2027-01-08 (new source row RC-19).
+
+### Changed (staleness backlog cleared)
+- Reviewed all 13 files flagged as overdue and bumped their dates. Content fixes:
+  - `obligations-by-role.md`: FRIA may cross-reference the DPIA (Art. 27(4) as amended); pointer to the Art. 50 Code of Practice and guidelines.
+  - `regulatory-watchlist-template.md`: starter rows refreshed (expired Art. 50(2) grace-period row removed; harmonised-standards row added; Norway pointer).
+  - `agents/CLAUDE.md`: rules to apply the amended AI Act and to check EEA status before assuming national application.
+  - `agents/TASK-TEMPLATES.md`, `intake/use-case-template.md`, and `starter-pack/` (classification check, compliance gate, DPIA minimum): add the 2026 prohibitions, the narrowed safety-component test, post-2026 dates, Art. 50, FRIA, AI literacy, and public-body and EEA questions.
+  - No content change needed: `recruitment-automated-decision-guidance.md`, `claim-source-register-template.md`, `agents/AGENTS.md`, `agents/OUTPUT-FORMAT.md`, `agents/SYSTEM-PROMPT.md`.
 
 Earlier in this release, housekeeping: one clear entry point, a properly named intake demo, a current EEA status note, a clear statement of what this project is, and a full watchlist review.
 

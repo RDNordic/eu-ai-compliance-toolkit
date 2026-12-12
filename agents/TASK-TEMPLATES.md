@@ -1,6 +1,6 @@
 # Task Templates
 
-> **Last updated:** 2026-02-23
+> **Last updated:** 2026-12-12
 
 ## Template: AI Act Classification
 Input:
@@ -12,7 +12,7 @@ Input:
 Output:
 - Prohibited/high-risk/limited/minimal classification
 - Article and annex references
-- Required obligations and deadlines
+- Required obligations and deadlines (from `eu-ai-act/application-dates.md`, which reflects the 2026 amendments)
 - Uncertainties and next checks
 
 ## Template: GDPR Lawful Basis
@@ -38,3 +38,4 @@ Output:
 - Completed sections
 - Residual risks
 - Prior consultation trigger check (Art. 36)
+- Whether an AI Act FRIA is also required (Art. 27), and which DPIA sections it can cross-reference (Art. 27(4) as amended)
